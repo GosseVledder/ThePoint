@@ -10,7 +10,7 @@ export const REOPEN_OPTIONS_KEY = 'reopenOptions';
 /** The setup guide, opened on first install and from the "no key yet" card. */
 export const ONBOARDING_PAGE = '/onboarding.html';
 /** Every cached summary; linked from the settings. */
-export const HISTORY_PAGE = '/history.html';
+export const HISTORY_PAGE = '/library.html';
 
 export type { ErrorCode, ErrorInfo, SummaryStep } from '@the-point/core/job';
 

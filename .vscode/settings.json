@@ -12,5 +12,6 @@
     "**/.wxt": true,
     "apps/mobile/android/app/build": true,
     "apps/mobile/dist": true
-  }
+  },
+  "java.configuration.updateBuildConfiguration": "automatic"
 }
